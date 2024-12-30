@@ -12,7 +12,7 @@ artsy scene based web app that generates and affects arpeggios as the user inter
 2. Look and Feel  
 2.1 TBD  
 
-3. [Technical Architecture](https://github.com/bobbythree/aprgeggio-generator/wiki/Architecture) 
+3. [Technical Architecture](https://github.com/bobbythree/aprgeggio-generator/wiki/Architecture)  
 3.1 HTML, Javascript, CSS  
 3.2 Node?  
 3.3 Backend - TBD  
