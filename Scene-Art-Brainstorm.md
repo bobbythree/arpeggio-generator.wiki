@@ -6,4 +6,9 @@
 1.4 Thunderstorm  
 1.5 Sunset  
 2. Color based  
-3. Abstract art based
+3. Abstract art based  
+  
+## Mechanics Ideas  
+1. Scale of sprite controls gain  
+2. Rotation of sprite controls an effect - TBD  
+3. TBD
