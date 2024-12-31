@@ -11,4 +11,4 @@
 ## Mechanics Ideas  
 1. Scale of sprite controls gain  
 2. Rotation of sprite controls an effect - TBD  
-3. TBD
+3. Flipping the sprite changes the arpeggio pattern from normal to reverse - TBD  
