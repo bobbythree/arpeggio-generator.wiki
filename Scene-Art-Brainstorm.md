@@ -9,6 +9,6 @@
 3. Abstract art based  
   
 ## Mechanics Ideas  
-1. Scale of sprite controls gain  
-2. Rotation of sprite controls an effect - TBD  
+1. Scale of sprite controls octave
+2. Rotation of sprite controls an effect - TBD but likely filter  
 3. Flipping the sprite changes the arpeggio pattern from normal to reverse - TBD  
