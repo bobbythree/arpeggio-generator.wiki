@@ -7,6 +7,7 @@
 1.5 Sunset  
 2. Color based  
 3. Abstract art based  
+4. Sad - abstract city where transport subtly fades lights on buildings in time with tempo and possibly indicate position 1:1:1
   
 ## Mechanics Ideas  
 1. Scale of sprite controls octave
