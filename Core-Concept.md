@@ -17,6 +17,10 @@ artsy scene based web app that generates and affects arpeggios as the user inter
 3.2 Node?  
 3.3 Backend - TBD  
 3.4 User Management - TBD  
+  
+4. Implementation Details  
+4.1 Loop is 1 measure (possibly longer)  
+4.2 When an arp is added, the arp should always start on the beat it was dropped.
 
 
 
