@@ -10,6 +10,7 @@
 4. Sad - abstract city where transport subtly fades lights on buildings in time with tempo and possibly indicate position 1:1:1
   
 ## Mechanics Ideas  
-1. Scale of sprite controls octave
-2. Rotation of sprite controls an effect - TBD but likely filter  
+1. Scale of sprite controls volume
+2. Rotation of sprite controls an effect - TBD 
 3. Flipping the sprite changes the arpeggio pattern from normal to reverse - TBD  
+4. Y position of the sprite on the stage controls octave - TBD  
