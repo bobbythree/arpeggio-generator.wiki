@@ -14,3 +14,4 @@
 2. Rotation of sprite controls an effect - TBD 
 3. Flipping the sprite changes the arpeggio pattern from normal to reverse - TBD  
 4. Y position of the sprite on the stage controls octave - TBD  
+5. Some objects are not arps but have an effect/modulation attached and arps are affected based on how far away they are - TBD  
